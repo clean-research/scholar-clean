@@ -1,0 +1,80 @@
+/* Scholar Clean panel, injected above the list of papers on a Google Scholar profile. */
+#sl-panel {
+  margin: 8px 0 0;
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #e3f6ea, #f5fbf7);
+  font-size: 13px;
+  line-height: 1.4;
+  color: #222;
+}
+#sl-panel .sl-head { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+#sl-panel .sl-logo { width: 20px; height: 20px; flex: 0 0 auto; }
+#sl-panel .sl-title { font-weight: 700; font-size: 15px; }
+#sl-panel .sl-beta {
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #3fae5a, #2a8f86);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+}
+#sl-panel .sl-sub { color: #5d7566; flex: 1 1 auto; }
+#sl-panel a { color: #2f6f47; }
+#sl-panel select { font: inherit; font-size: 12px; padding: 1px 2px; border: 1px solid #c3dccb; border-radius: 4px; background: #fff; color: #222; }
+
+#sl-panel .sl-flex { display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap; }
+#sl-panel .sl-main { flex: 1 1 320px; min-width: 0; }
+
+#sl-panel .sl-bar { display: flex; border-radius: 6px; overflow: hidden; margin-bottom: 8px; }
+#sl-panel .sl-seg { padding: 5px 8px; min-width: 44px; display: flex; flex-direction: column; white-space: nowrap; }
+#sl-panel .sl-seg i { color: #6b7780; font-style: normal; }
+#sl-panel .sl-Q1 { background: #a4e28f; }
+#sl-panel .sl-Q2 { background: #eaffa3; }
+#sl-panel .sl-Q3 { background: #fdee8a; }
+#sl-panel .sl-Q4 { background: #f8d57e; }
+#sl-panel .sl-NA { background: #ececec; }
+
+#sl-panel .sl-metrics { border-collapse: collapse; }
+#sl-panel .sl-metrics th, #sl-panel .sl-metrics td { padding: 2px 14px 2px 0; text-align: right; font-weight: 400; white-space: nowrap; }
+#sl-panel .sl-metrics th { color: #5d7566; }
+#sl-panel .sl-metrics th[title] { text-decoration: underline dotted; cursor: help; }
+#sl-panel .sl-metrics td:first-child { text-align: left; }
+#sl-panel .sl-clean td { font-weight: 700; }
+#sl-panel .sl-trust { padding: 1px 7px; border-radius: 10px; font-weight: 700; cursor: help; }
+#sl-panel .sl-t-hi { background: #c9efbd; color: #1e6b12; }
+#sl-panel .sl-t-mid { background: #fdee8a; color: #6b5a00; }
+#sl-panel .sl-t-lo { background: #fde2e0; color: #a3261d; }
+#sl-panel .sl-note { color: #5d7566; margin-top: 6px; }
+
+#sl-panel .sl-pie-box { flex: 0 0 auto; }
+#sl-panel .sl-pie-row { display: flex; gap: 12px; align-items: center; margin-top: 6px; }
+#sl-panel .sl-pie { width: 92px; height: 92px; border-radius: 50%; flex: 0 0 auto; }
+#sl-panel .sl-legend { font-size: 12px; color: #444; line-height: 1.5; }
+#sl-panel .sl-legend i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 5px; }
+#sl-panel .sl-pct { font-size: 22px; font-weight: 700; line-height: 1.1; color: #222; }
+
+#sl-panel #sl-opts { margin-top: 12px; padding-top: 10px; border-top: 1px solid #c3dccb; }
+#sl-panel .sl-row { margin-bottom: 8px; }
+#sl-panel .sl-row label { margin-right: 10px; white-space: nowrap; }
+#sl-panel .sl-row label.sl-wrap { white-space: normal; }
+#sl-panel textarea { width: 100%; max-width: 420px; box-sizing: border-box; margin-top: 4px; font: inherit; }
+#sl-panel .sl-sources { line-height: 1.7; }
+#sl-panel .sl-sources i { color: #5d7566; }
+#sl-panel .sl-disclaimer { color: #5d7566; font-size: 12px; margin-bottom: 0; }
+
+/* Rows of excluded papers */
+tr.gsc_a_tr.sl-flag .gsc_a_at,
+tr.gsc_a_tr.sl-flag .gs_gray { opacity: 0.45; }
+tr.gsc_a_tr.sl-hidden { display: none; }
+.sl-badge {
+  display: inline-block;
+  margin-top: 3px;
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: #fde2e0;
+  color: #a3261d;
+  font-size: 11px;
+}
