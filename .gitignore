@@ -4,4 +4,5 @@ __pycache__/
 *.zip
 *.crx
 *.pem
+dist/
 .claude/

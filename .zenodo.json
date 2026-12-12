@@ -1,0 +1,18 @@
+{
+  "title": "Scholar Clean: Google Scholar metrics without questionable journals",
+  "upload_type": "software",
+  "description": "<p>Scholar Clean is a browser extension that flags papers in questionable journals on Google Scholar profiles and recomputes the profile's metrics without them: papers, citations, h-index and i10-index.</p><p>It also shows the share of papers in questionable journals, for all years or per year, and an experimental Trust-index: 100 × (papers not excluded ÷ all papers) × (h-index without excluded ÷ h-index of all papers).</p><p>Each journal list (MDPI, Hindawi, a Beall-based list from Stop Predatory Journals, other flagged journals, Frontiers) is a filter the user can switch on or off, and users can add their own list. The extension makes no network requests and collects no data.</p><p>The lists are third-party opinions and heuristics. Being flagged says nothing about the quality of an individual paper or the integrity of its authors.</p>",
+  "creators": [
+    { "name": "Clean Research" }
+  ],
+  "keywords": [
+    "Google Scholar",
+    "predatory journals",
+    "research integrity",
+    "bibliometrics",
+    "h-index",
+    "browser extension"
+  ],
+  "license": "mit",
+  "access_right": "open"
+}

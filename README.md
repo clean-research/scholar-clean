@@ -90,7 +90,7 @@ The file is stored in the browser and is used for every profile afterwards.
 
 ## Privacy
 
-Scholar Clean makes no network requests and collects no data. It reads the profile page you have open, and stores your settings and the optional SCImago file in Chrome's extension storage.
+Scholar Clean makes no network requests and collects no data. It reads the profile page you have open, and stores your settings and the optional SCImago file in Chrome's extension storage. The full policy is in [PRIVACY.md](PRIVACY.md).
 
 ## Development
 
@@ -107,14 +107,16 @@ src/
   lists/             generated Beall-based list and its license
   popup.*            toolbar popup
 demo/                offline demo page with a fictitious profile
-tools/               scripts that regenerate the list and the icons
+store/               Chrome Web Store listing: texts, screenshots and promo tile
+tools/               scripts that regenerate the list and the icons, and build the store ZIP
 ```
 
 - **Try changes without Scholar**: open `demo/index.html` in a browser. Add `?hl=es` (or `pt`, `fr`, `de`, `it`, `zh`) to the address to switch language.
 - **Add a language**: copy the `en` block in `src/i18n.js`, translate the values and add the language name to `NAMES`. Missing keys fall back to English. For the name and description Chrome shows, add a folder under `_locales/`.
 - **Edit the lists**: the MDPI, Hindawi and "other" lists are plain text at the top of `src/journals.js`.
 - **Update the Beall-based list**: download `journals.csv` and `publishers.csv` from the `_data` folder of the Stop Predatory Journals repository, then run `python3 tools/build_lists.py journals.csv publishers.csv`.
-- **Redraw the icons**: `python3 tools/make_icons.py` (needs Pillow).
+- **Redraw the icons**: `python3 tools/make_icons.py` (needs Pillow). It also redraws the logo and the store promo tile.
+- **Build the Chrome Web Store package**: `python3 tools/package.py` writes `dist/scholar-clean-<version>.zip` with only the files the extension needs. The listing texts are in [store/listing.md](store/listing.md).
 
 ## About Clean Research
 
@@ -124,6 +126,12 @@ Clean Research publishes free, open-source tools that show where research is pub
 - **Private.** The tools run in your browser, make no network requests and collect no data.
 - **Adjustable.** Every list is a filter you can switch off, and you can add your own.
 - **Clear about limits.** A flag is a third-party opinion or a heuristic, not a verdict on a paper or its authors.
+
+## How to cite
+
+Use **Cite this repository** in the sidebar of the GitHub page, which reads [CITATION.cff](CITATION.cff):
+
+> Clean Research. Scholar Clean (version 1.3.0) [Computer software]. https://github.com/clean-research/scholar-clean
 
 ## Contributing
 
