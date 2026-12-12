@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Scholar Clean demo (fictitious profile)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../src/panel.css">
+  <style>
+    /* Rough imitation of a Google Scholar profile, only so the panel can be developed offline. */
+    body { margin: 0; font: 13px/1.4 Arial, sans-serif; color: #222; background: #fff; }
+    .demo-note { background: #fff8d6; padding: 6px 16px; font-size: 12px; color: #6b5a00; }
+    main { max-width: 760px; margin: 0 auto; padding: 16px; }
+    .profile { display: flex; gap: 16px; align-items: center; margin-bottom: 8px; }
+    .avatar { width: 72px; height: 72px; border-radius: 50%; background: #d7e3dc; }
+    .profile h1 { font-size: 22px; font-weight: 400; margin: 0 0 4px; }
+    .profile div { color: #555; }
+    #gsc_a_t { width: 100%; border-collapse: collapse; }
+    #gsc_a_t th { text-align: left; font-size: 12px; font-weight: 400; color: #1a0dab; text-transform: uppercase; background: #f5f5f5; padding: 10px 8px; }
+    #gsc_a_t td { padding: 8px; vertical-align: top; border-bottom: 1px solid #eee; }
+    .gsc_a_at { color: #1a0dab; font-size: 14px; text-decoration: none; }
+    .gs_gray { color: #777; }
+    .gsc_a_c, .gsc_a_y { text-align: right; white-space: nowrap; width: 70px; }
+    .gsc_a_ac { color: #1a0dab; text-decoration: none; }
+    #gsc_bpf_more { margin: 12px auto; display: block; }
+  </style>
+</head>
+<body>
+  <div class="demo-note">Demo page with a fictitious profile and illustrative quartiles. Add <code>?hl=es</code> (pt, fr, de, it, zh) to the address to try another language.</div>
+  <main>
+    <div class="profile">
+      <div class="avatar"></div>
+      <div><h1>Alex Example</h1><div>Example University · Robotics · IoT · Applied AI</div></div>
+    </div>
+    <table id="gsc_a_t">
+      <thead><tr><th>Title</th><th class="gsc_a_c">Cited by</th><th class="gsc_a_y">Year</th></tr></thead>
+      <tbody id="gsc_a_b">
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">A deep learning pipeline for low-cost air quality sensing</a><div class="gs_gray">A Example, B Sample, C Placeholder</div><div class="gs_gray">Sensors 21 (4), 1123<span class="gs_oph">, 2021</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">96</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2021</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">Reproducible evaluation of citation-based indicators</a><div class="gs_gray">A Example, D Mock</div><div class="gs_gray">Scientometrics 126 (7), 5551-5573<span class="gs_oph">, 2021</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">88</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2021</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">Edge computing for precision agriculture: a field study</a><div class="gs_gray">B Sample, A Example</div><div class="gs_gray">IEEE Access 8, 104512-104525<span class="gs_oph">, 2020</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">74</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2020</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">Circular economy indicators for mid-sized cities</a><div class="gs_gray">A Example, E Demo</div><div class="gs_gray">Sustainability 12 (9), 3601<span class="gs_oph">, 2020</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">61</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2020</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">Open hardware for teaching control engineering</a><div class="gs_gray">A Example, C Placeholder, F Test</div><div class="gs_gray">Nature Communications 13 (1), 2210<span class="gs_oph">, 2022</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">57</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2022</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">Gamified tutoring and learner persistence</a><div class="gs_gray">D Mock, A Example</div><div class="gs_gray">Computers in Human Behavior 131, 107221<span class="gs_oph">, 2022</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">49</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2022</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">A hybrid metaheuristic for flexible job-shop scheduling</a><div class="gs_gray">A Example, B Sample</div><div class="gs_gray">Mathematical Problems in Engineering 2019<span class="gs_oph">, 2019</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">38</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2019</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">Screen time and self-reported sleep in undergraduates</a><div class="gs_gray">E Demo, A Example</div><div class="gs_gray">Frontiers in Psychology 12, 640911<span class="gs_oph">, 2021</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">33</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2021</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">Benchmarking gradient boosting on tabular data</a><div class="gs_gray">A Example, F Test</div><div class="gs_gray">Expert Systems with Applications 198, 116812<span class="gs_oph">, 2022</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">31</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2022</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">Life-cycle assessment of small photovoltaic plants</a><div class="gs_gray">C Placeholder, A Example</div><div class="gs_gray">Journal of Cleaner Production 310, 127430<span class="gs_oph">, 2021</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">27</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2021</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">Vision-based fall detection with wearable fusion</a><div class="gs_gray">A Example, B Sample</div><div class="gs_gray">Sensors 23 (2), 801<span class="gs_oph">, 2023</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">22</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2023</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">A survey on trust in recommender systems</a><div class="gs_gray">A Example, D Mock</div><div class="gs_gray">PLoS ONE 18 (3), e0281234<span class="gs_oph">, 2023</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">19</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2023</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">Low-power LoRa mesh for landslide monitoring</a><div class="gs_gray">B Sample, A Example</div><div class="gs_gray">Electronics 12 (5), 1150<span class="gs_oph">, 2023</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">14</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2023</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">Student attitudes toward remote laboratories</a><div class="gs_gray">A Example, E Demo</div><div class="gs_gray">Open Journal of Social Sciences 7 (4), 112-124<span class="gs_oph">, 2019</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">9</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2019</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">Fuzzy control of a quadrotor testbed</a><div class="gs_gray">A Example, F Test</div><div class="gs_gray">Lecture Notes in Computer Science 13456, 201-214<span class="gs_oph">, 2022</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">8</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2022</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">An IoT architecture for smart irrigation</a><div class="gs_gray">B Sample, A Example</div><div class="gs_gray">American Journal of Engineering Research 9 (2), 45-51<span class="gs_oph">, 2020</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">6</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2020</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">Explaining dropout with interpretable models</a><div class="gs_gray">A Example, D Mock</div><div class="gs_gray">Applied Sciences 14 (3), 998<span class="gs_oph">, 2024</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">5</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2024</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">Digital twins for water utilities: early lessons</a><div class="gs_gray">A Example, C Placeholder</div><div class="gs_gray">Water 16 (8), 1102<span class="gs_oph">, 2024</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">3</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2024</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">Measuring research integrity training outcomes</a><div class="gs_gray">A Example</div><div class="gs_gray">Scientometrics 129 (2), 1021-1040<span class="gs_oph">, 2024</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#">2</a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2024</span></td></tr>
+        <tr class="gsc_a_tr"><td class="gsc_a_t"><a class="gsc_a_at" href="#">Teaching robotics with open simulators</a><div class="gs_gray">A Example, B Sample</div><div class="gs_gray">arXiv preprint arXiv:2401.00000<span class="gs_oph">, 2024</span></div></td><td class="gsc_a_c"><a class="gsc_a_ac gs_ibl" href="#"></a></td><td class="gsc_a_y"><span class="gsc_a_h gsc_a_hc gs_ibl">2024</span></td></tr>
+      </tbody>
+    </table>
+    <button id="gsc_bpf_more">Show more</button>
+  </main>
+  <script>
+    // Imitates Scholar's "Show more": adds a second page of papers after a short delay, then disables itself.
+    document.getElementById('gsc_bpf_more').addEventListener('click', (e) => {
+      const more = [
+        ['Calibration drift in low-cost particulate sensors', 'Atmosphere 13 (6), 944', 12, 2022],
+        ['A dataset of annotated laboratory sessions', 'Data in Brief 41, 107903', 7, 2022],
+        ['Curriculum design for embedded systems courses', 'IEEE Transactions on Education 66 (2), 130-138', 11, 2023],
+        ['Peer assessment at scale: a replication', 'Computers and Education 180, 104432', 16, 2022],
+        ['Energy harvesting for remote sensor nodes', 'Energies 15 (4), 1410', 4, 2022],
+        ['Notes on reproducible bibliometrics', 'Journal of Informetrics 17 (1), 101370', 10, 2023],
+      ];
+      setTimeout(() => {
+        const tbody = document.getElementById('gsc_a_b');
+        for (const [title, venue, cites, year] of more) {
+          const tr = tbody.querySelector('tr').cloneNode(true);
+          tr.className = 'gsc_a_tr';
+          const badge = tr.querySelector('.sl-badge');
+          if (badge) badge.remove();
+          tr.querySelector('.gsc_a_at').textContent = title;
+          const gray = tr.querySelectorAll('.gs_gray');
+          gray[0].textContent = 'A Example';
+          gray[1].textContent = venue + ', ' + year;
+          tr.querySelector('.gsc_a_ac').textContent = cites;
+          tr.querySelector('.gsc_a_y span').textContent = year;
+          tbody.appendChild(tr);
+        }
+        e.target.disabled = true;
+      }, 400);
+    });
+  </script>
+  <script src="chrome-shim.js"></script>
+  <script src="../src/i18n.js"></script>
+  <script src="../src/lists/stop-predatory-journals.js"></script>
+  <script src="../src/journals.js"></script>
+  <script src="../src/content.js"></script>
+</body>
+</html>
