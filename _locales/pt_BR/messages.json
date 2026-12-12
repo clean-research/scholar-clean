@@ -1,0 +1,8 @@
+{
+  "extName": {
+    "message": "Scholar Clean"
+  },
+  "extDescription": {
+    "message": "Sinaliza revistas questionáveis em perfis do Google Acadêmico e recalcula citações, índice h e um Trust-index sem elas."
+  }
+}
