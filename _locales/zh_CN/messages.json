@@ -1,0 +1,8 @@
+{
+  "extName": {
+    "message": "Scholar Clean"
+  },
+  "extDescription": {
+    "message": "在 Google Scholar 个人主页上标记可疑期刊，并在剔除它们后重新计算引用数、h 指数和 Trust-index。"
+  }
+}
