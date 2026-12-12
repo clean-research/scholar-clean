@@ -1,0 +1,8 @@
+{
+  "extName": {
+    "message": "Scholar Clean"
+  },
+  "extDescription": {
+    "message": "Markiert fragwürdige Zeitschriften in Google-Scholar-Profilen und berechnet Zitationen, h-Index und Trust-index ohne sie."
+  }
+}
