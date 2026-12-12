@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Draw the extension icons (a green pie with a red slice) into icons/ and the
-Clean Research logo into docs/logo.png. Requires Pillow."""
+"""Draw the extension icons (a green pie with a red slice) into icons/, the
+Clean Research logo into docs/logo.png and the Chrome Web Store promo tile into
+store/promo-small-440x280.png. Requires Pillow."""
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
@@ -54,6 +55,27 @@ def draw_logo(scale=2):
     return img.crop(img.getbbox())
 
 
+def draw_promo(scale=4):
+    """Small promo tile for the Chrome Web Store: 440x280, no transparency."""
+    w, h = 440 * scale, 280 * scale
+    img = Image.new("RGB", (w, h), (234, 246, 238))
+    d = ImageDraw.Draw(img)
+    size = 92 * scale
+    x0, y0 = (w - size) // 2, 34 * scale
+    box = (x0, y0, x0 + size, y0 + size)
+    d.ellipse(box, fill=GREEN[:3])
+    d.pieslice(box, start=-90, end=0, fill=RED[:3])
+    hole = size * 0.31
+    d.ellipse((x0 + hole, y0 + hole, x0 + size - hole, y0 + size - hole), fill=(234, 246, 238))
+    bold = font(BOLD_FONTS, 42 * scale)
+    title = "Scholar Clean"
+    d.text(((w - d.textlength(title, font=bold)) / 2, 142 * scale), title, font=bold, fill=(31, 45, 36))
+    regular = font(REGULAR_FONTS, 17 * scale)
+    tagline = "Metrics without questionable journals"
+    d.text(((w - d.textlength(tagline, font=regular)) / 2, 204 * scale), tagline, font=regular, fill=(77, 104, 88))
+    return img.resize((440, 280), Image.LANCZOS)
+
+
 def draw(size, scale=8):
     s = size * scale
     img = Image.new("RGBA", (s, s), (0, 0, 0, 0))
@@ -75,3 +97,7 @@ if __name__ == "__main__":
     logo = ROOT / "docs" / "logo.png"
     draw_logo().save(logo)
     print("wrote", logo)
+    promo = ROOT / "store" / "promo-small-440x280.png"
+    promo.parent.mkdir(exist_ok=True)
+    draw_promo().save(promo)
+    print("wrote", promo)
