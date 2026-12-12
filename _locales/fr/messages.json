@@ -1,0 +1,8 @@
+{
+  "extName": {
+    "message": "Scholar Clean"
+  },
+  "extDescription": {
+    "message": "Signale les revues douteuses sur les profils Google Scholar et recalcule citations, indice h et un Trust-index sans elles."
+  }
+}
