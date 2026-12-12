@@ -4,6 +4,8 @@
 
 # Scholar Clean
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25132465.svg)](https://doi.org/10.5281/zenodo.25132465)
+
 **Beta.** A Chrome extension that flags papers in questionable journals on any Google Scholar profile and recomputes the profile's metrics without them. It is the first tool from [Clean Research](https://github.com/clean-research), an open initiative for transparent research.
 
 ![Scholar Clean panel on a demo profile](docs/screenshot.png)
@@ -129,9 +131,11 @@ Clean Research publishes free, open-source tools that show where research is pub
 
 ## How to cite
 
-Use **Cite this repository** in the sidebar of the GitHub page, which reads [CITATION.cff](CITATION.cff):
+Every release is archived on Zenodo:
 
-> Clean Research. Scholar Clean (version 1.3.0) [Computer software]. https://github.com/clean-research/scholar-clean
+> Clean Research. (2026). Scholar Clean: Google Scholar metrics without questionable journals. Zenodo. https://doi.org/10.5281/zenodo.25132465
+
+That DOI always resolves to the latest version. To cite one version, use its own DOI; version 1.3.0 is [10.5281/zenodo.25132466](https://doi.org/10.5281/zenodo.25132466). You can also use **Cite this repository** in the sidebar of the GitHub page, which reads [CITATION.cff](CITATION.cff).
 
 ## Contributing
 

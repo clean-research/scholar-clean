@@ -7,6 +7,7 @@ authors:
   - name: "Clean Research"
 version: "1.3.0"
 date-released: "2026-12-12"
+doi: "10.5281/zenodo.25132465"
 license: MIT
 repository-code: "https://github.com/clean-research/scholar-clean"
 url: "https://github.com/clean-research/scholar-clean"
